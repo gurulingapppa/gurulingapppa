@@ -8,7 +8,7 @@ running on tens of thousands of farms.
 
 ---
 
-## ⭐ Start here: top 3 projects
+## ⭐ Start here: top 4 projects
 
 ### 1. [Eucalyptus Plantation Age Estimation & Harvest Detection](https://github.com/gurulingapppa/eucalyptus-plantation-age-estimation)
 Predicts plantation age (Young / Mature / Old + continuous age) and recent harvest from Sentinel-1/2 monthly time series.
@@ -30,6 +30,13 @@ Detects tree-cover loss from Sentinel-2 and labels what replaced it (agriculture
 - Cross-checked against Hansen Global Forest Change
 - `Google Earth Engine` `Sentinel-2` `NumPy` `time-series signatures`
 
+### 4. [NDVI Signature-Based Tree Cover Mapping](https://github.com/gurulingapppa/ndvi-signature-tree-cover)
+Classifies tree cover by matching each pixel's full-year NDVI curve against k-means signature libraries (nearest centroid).
+- 36 composites per year from Sentinel-2 (Earth Engine) or Landsat 8/9 (Planetary Computer)
+- Head-to-head comparison with a Dynamic World method across 4 regions: wins in dry deciduous forest (κ 0.47 vs 0.24), because the full-year curve sees the leaf-off season
+- Chunked matching over millions of pixels; signature transferability tested across climate zones
+- `Google Earth Engine` `Landsat` `k-means` `NumPy`
+
 ---
 
 ## 📂 More projects
@@ -37,7 +44,6 @@ Detects tree-cover loss from Sentinel-2 and labels what replaced it (agriculture
 | Project | What it does |
 |---|---|
 | [sentinel2-tree-cover-mapping](https://github.com/gurulingapppa/sentinel2-tree-cover-mapping) | Label-free 10 m tree-cover mapping; 73–85 % accuracy on forest areas |
-| [ndvi-signature-tree-cover](https://github.com/gurulingapppa/ndvi-signature-tree-cover) | NDVI signature-matching tree cover (k-means + nearest centroid), compared head-to-head with a Dynamic World method |
 | [satellite-timeseries-extraction](https://github.com/gurulingapppa/satellite-timeseries-extraction) | Monthly NDVI/BSI/SAR per farm polygon from public STAC data; numba zonal stats, OpenEO mapping |
 | [crop-harvest-date-detection](https://github.com/gurulingapppa/crop-harvest-date-detection) | Pixel-level Rabi wheat harvest dates from Sentinel-2 NDVI (Punjab, median 9–10 April) |
 | [geospatial-toolkit](https://github.com/gurulingapppa/geospatial-toolkit) | `geotk` CLI: validation, area IoU, mosaicking, forest fragmentation, cloud fill, zonal stats |
