@@ -1,10 +1,21 @@
 ### Hi, I'm Gurulingappa 👋
 
-**Geospatial Data Scientist | Remote Sensing · Machine Learning · Earth Observation at scale**
+**Senior Data Scientist | Geospatial Data Scientist**
 
-I build satellite-data pipelines that turn Sentinel-1/2 and Landsat time series into decisions about
-forests, plantations, crops and climate risk: from raw imagery to validated maps, models and dashboards
-running on tens of thousands of farms.
+I'm a data scientist who builds end-to-end machine-learning solutions, from messy raw data to validated
+models running in production. My core strengths are general data science: feature engineering,
+time-series modelling, ensemble learning, model validation and robustness testing, and turning results
+into clear dashboards and decisions for stakeholders.
+
+My domain specialty is **geospatial and Earth-observation data**. I work with satellite imagery
+(Sentinel-1/2, Landsat), Google Earth Engine and STAC pipelines to answer questions about forests,
+agriculture and climate risk at scale, across tens of thousands of farms and whole districts.
+
+- 🤖 **Machine learning:** classification, regression, stacking ensembles, imbalanced data, forecasting
+- 📈 **Time series:** feature extraction, gap-filling, change and event detection, seasonality
+- ✅ **Validation:** holdout design, accuracy assessment, sensitivity and robustness analysis
+- 🛰️ **Geospatial:** remote sensing, Earth Engine, raster/vector processing, large-scale extraction
+- 📊 **Delivery:** reproducible pipelines, tested code, dashboards and reports
 
 ---
 
